@@ -1,0 +1,14 @@
+{
+  "name": "nodejs-task-manager",
+  "version": "1.0.0",
+  "description": "Dockerized Task Management Application using Node.js and MySQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.14.3",
+    "dotenv": "^16.6.1"
+  }
+}
